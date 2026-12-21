@@ -18,6 +18,7 @@ just sharing my progress in DSA
 | [0033-search-in-rotated-sorted-array](https://github.com/karannegi18/leetcodeDSA/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/karannegi18/leetcodeDSA/tree/main/0035-search-insert-position/) | Easy |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/karannegi18/leetcodeDSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0215-kth-largest-element-in-an-array](https://github.com/karannegi18/leetcodeDSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/karannegi18/leetcodeDSA/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/karannegi18/leetcodeDSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Binary Search
@@ -125,6 +126,7 @@ just sharing my progress in DSA
 ## Sorting
 |  |
 | ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/karannegi18/leetcodeDSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/karannegi18/leetcodeDSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Binary Lifting
 |  |
@@ -148,6 +150,7 @@ just sharing my progress in DSA
 |  |
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/karannegi18/leetcodeDSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0215-kth-largest-element-in-an-array](https://github.com/karannegi18/leetcodeDSA/tree/master/0215-kth-largest-element-in-an-array) |
 ## Design
 |  |
 | ------- |
@@ -172,4 +175,12 @@ just sharing my progress in DSA
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/karannegi18/leetcodeDSA/tree/master/0173-binary-search-tree-iterator) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/karannegi18/leetcodeDSA/tree/master/0215-kth-largest-element-in-an-array) |
+## Quickselect
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/karannegi18/leetcodeDSA/tree/master/0215-kth-largest-element-in-an-array) |
 <!---LeetCode Topics End-->
