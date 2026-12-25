@@ -18,6 +18,7 @@ just sharing my progress in DSA
 | [0033-search-in-rotated-sorted-array](https://github.com/karannegi18/leetcodeDSA/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/karannegi18/leetcodeDSA/tree/main/0035-search-insert-position/) | Easy |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/karannegi18/leetcodeDSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0200-number-of-islands](https://github.com/karannegi18/leetcodeDSA/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/karannegi18/leetcodeDSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/karannegi18/leetcodeDSA/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/karannegi18/leetcodeDSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -62,6 +63,7 @@ just sharing my progress in DSA
 | [0124-binary-tree-maximum-path-sum](https://github.com/karannegi18/leetcodeDSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/karannegi18/leetcodeDSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/karannegi18/leetcodeDSA/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/karannegi18/leetcodeDSA/tree/master/0200-number-of-islands) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/karannegi18/leetcodeDSA/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/karannegi18/leetcodeDSA/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/karannegi18/leetcodeDSA/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
@@ -76,6 +78,7 @@ just sharing my progress in DSA
 | [0100-same-tree](https://github.com/karannegi18/leetcodeDSA/tree/master/0100-same-tree) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/karannegi18/leetcodeDSA/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/karannegi18/leetcodeDSA/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/karannegi18/leetcodeDSA/tree/master/0200-number-of-islands) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/karannegi18/leetcodeDSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0547-number-of-provinces](https://github.com/karannegi18/leetcodeDSA/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/karannegi18/leetcodeDSA/tree/master/0662-maximum-width-of-binary-tree) |
@@ -197,9 +200,14 @@ just sharing my progress in DSA
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/karannegi18/leetcodeDSA/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/karannegi18/leetcodeDSA/tree/master/0547-number-of-provinces) |
 ## Graph Theory
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/karannegi18/leetcodeDSA/tree/master/0547-number-of-provinces) |
+## Matrix
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/karannegi18/leetcodeDSA/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
