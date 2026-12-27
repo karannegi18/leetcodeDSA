@@ -21,6 +21,7 @@ just sharing my progress in DSA
 | [0200-number-of-islands](https://github.com/karannegi18/leetcodeDSA/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/karannegi18/leetcodeDSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/karannegi18/leetcodeDSA/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
+| [0542-01-matrix](https://github.com/karannegi18/leetcodeDSA/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/karannegi18/leetcodeDSA/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/karannegi18/leetcodeDSA/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/karannegi18/leetcodeDSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -83,6 +84,7 @@ just sharing my progress in DSA
 | [0199-binary-tree-right-side-view](https://github.com/karannegi18/leetcodeDSA/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/karannegi18/leetcodeDSA/tree/master/0200-number-of-islands) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/karannegi18/leetcodeDSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0542-01-matrix](https://github.com/karannegi18/leetcodeDSA/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/karannegi18/leetcodeDSA/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/karannegi18/leetcodeDSA/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/karannegi18/leetcodeDSA/tree/master/0733-flood-fill) |
@@ -118,6 +120,7 @@ just sharing my progress in DSA
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/karannegi18/leetcodeDSA/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0542-01-matrix](https://github.com/karannegi18/leetcodeDSA/tree/master/0542-01-matrix) |
 ## DP on Trees
 |  |
 | ------- |
@@ -215,6 +218,7 @@ just sharing my progress in DSA
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/karannegi18/leetcodeDSA/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/karannegi18/leetcodeDSA/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/karannegi18/leetcodeDSA/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/karannegi18/leetcodeDSA/tree/master/0994-rotting-oranges) |
 <!---LeetCode Topics End-->
